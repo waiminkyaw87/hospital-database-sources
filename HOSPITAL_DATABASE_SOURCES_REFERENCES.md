@@ -18,11 +18,12 @@ The app’s reports are designed to be **compatible in layout** with commonly us
 
 The following public documents describe those forms:
 
-### 1.1 Hospital Form Manual 2013 (Forms I and III)
+### 1.1 Hospital Form Manual 2013 (Forms I, II and III)
 
 - **Title:** Hospital Form Manual 2013  
 - **Publisher:** Ministry of Health, Myanmar  
-- **Content:** Definitions and layouts for Forms I and III and related hospital reporting forms.  
+- **Content:** Definitions and layouts for Forms I, II and III and related hospital reporting forms, including the administrative indicators table.  
+- **Relevant pages in the PDF:** Administrative indicators – page 14; Form I – page 15; Form II – page 16; Form III – page 17.  
 - **URL:**  
   <https://www.moh.gov.mm/wp-content/uploads/2025/10/Hospital-Form-Manual-2013.pdf>
 
@@ -31,6 +32,7 @@ The following public documents describe those forms:
 - **Title:** Data Dictionary 2025 (updated)  
 - **Publisher:** Department of Public Health (DPH), Ministry of Health Myanmar  
 - **Content:** Indicator definitions and data elements used for primary health care statistics, including Form IA.  
+- **Relevant pages in the PDF:** Form IA tables and indicator definitions – pages 179 to 185 (download the PDF first; loading may take up to about one minute).
 - **URL:**  
   <https://dph.moh.gov.mm/wp-content/uploads/2026/01/Data-Dictionary_2025-updated.pdf>
 
